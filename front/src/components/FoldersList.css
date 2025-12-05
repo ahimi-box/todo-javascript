@@ -1,0 +1,51 @@
+/* フォルダリスト */
+.folder-item {
+  display: flex; /* アイテムとボタンを横並びにする */
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 8px;
+  cursor:pointer;
+  /* padding: 5px 10px; */
+  border-radius: 4px;
+  transition: background 0.2s; /* 背景色が変わるときに 0.2秒かけてアニメーション */
+}
+
+.folder-item:hover {
+  background-color: #f0f0f0;
+  color: #333333;
+}
+
+.folder-item.selected {
+  font-weight: bold;
+  background-color: #d2d0ff;
+  color: blue;
+}
+
+.folder-actions button {
+  margin-left: 8px;
+  font-size: 0.8rem;
+  padding: 2px 4px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+  border: none;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.edit-btn:hover {
+  background-color: #e0a800;
+}
+
+.delete-btn {
+  background-color: #f44336;
+  border: none;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}

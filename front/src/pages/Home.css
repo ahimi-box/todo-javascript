@@ -1,0 +1,48 @@
+/* 全体レイアウト */
+.home-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  /* background: #f0f2f5; */
+}
+
+/* サイドバー */
+aside {
+  width: 250px;
+  /* background: #fff; */
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+aside h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+/* ボタン共通 */
+.create-btn {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 12px;
+  background: #4caf50;
+  color: #FFF;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.create-btn:hover {
+  background: #45a049;
+}
+
+/* メイン */
+main {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+main h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
